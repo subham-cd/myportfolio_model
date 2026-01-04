@@ -109,7 +109,7 @@ const Home = () => {
       <div className='absolute bottom-2 left-2'>
         <img
          className='w-10 h-10 cursor-pointer object-contain'
-        src={isPlayingMusic ? soundoff : soundon} alt='sound' 
+        src={!isPlayingMusic ? soundoff : soundon} alt='jukebox' 
         onClick={()=>setIsPlayingMusic(!isPlayingMusic)}/>
       </div>
 

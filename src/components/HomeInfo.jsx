@@ -32,7 +32,7 @@ const HomeInfo = ({ currentStage }) => {
   if (currentStage === 2) {
     return (
       <InfoBox link="/about" btnText="Know more about me">
-        I’m a curious Computer Science student 
+        I’m a curious Computer Science student 🕹️ 
         who enjoys turning ideas into real-world applications through code
       </InfoBox>
     );
@@ -41,7 +41,7 @@ const HomeInfo = ({ currentStage }) => {
   if (currentStage === 3) {
     return (
       <InfoBox link="/projects" btnText="View my projects">
-        Explore some of the projects where I turned ideas into functional web applications
+        Explore some of the projects where I turned ideas into functional web applications 🛰️
       </InfoBox>
     );
   }
@@ -50,7 +50,7 @@ const HomeInfo = ({ currentStage }) => {
     return (
       <InfoBox link="/contact" btnText="Let's talk">
         Need a project done or looking for a developer? <br />
-        I’m just a few keystrokes away
+        I’m just a few keystrokes away ⌨️
       </InfoBox>
     );
   }

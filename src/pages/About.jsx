@@ -15,8 +15,7 @@ const About = () => {
 
       <div className="mt-5 flex flex-col gap-3 text-slate-500">
         <p>
-          Aspiring Software Engineer, who learns everyday, who codes everyday, 
-          trying to solve problems with code.
+          An aspiring Software Engineer who learns every day, codes every day, and strives to solve problems through code. 👨‍💻
         </p>
       </div>
 
