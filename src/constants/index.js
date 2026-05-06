@@ -194,6 +194,22 @@ export const socialLinks = [
 
 export const projects = [
     {
+        title: "Mocky AI",
+        description: "A career operating system with AI mock interviews, ATS resume analysis, GitHub audit, and role-based coding assessments powered by Groq + Llama models.",
+        tech: ["React", "TypeScript", "FastAPI", "Groq", "Docker", "TailwindCSS"],
+        theme: 'btn-back-purple',
+        iconUrl: nextjs,
+        link: "https://mocky-p3ln.vercel.app/",
+    },
+    {
+        title: "Spam Guard AI",
+        description: "A full-stack spam detection platform using a custom-trained Logistic Regression + TF-IDF model with confidence scoring, keyword highlighting, and feedback loop support.",
+        tech: ["React", "FastAPI", "Scikit-Learn", "TailwindCSS", "Framer Motion", "Pandas"],
+        theme: 'btn-back-red',
+        iconUrl: python,
+        link: "https://fairlens-two-tan.vercel.app/",
+    },
+    {
         title: "Food Delivery App (Foodxieee)",
         description: "A comprehensive MERN stack food delivery platform with user authentication, restaurant management, and real-time order processing.",
         tech: ["React", "Node.js", "Express", "MongoDB", "JWT"],
